@@ -1,0 +1,2 @@
+Built a full-stack bookstore website utilizing HTML, CSS, JavaScript, PHP, and PHPMyAdmin for database management. The platform includes comprehensive features such as product listings, detailed book pages, and a fully functional add-to-cart system, providing users with a seamless shopping experience from browsing to checkout. This project showcases my ability to integrate front-end and back-end technologies
+to create a dynamic, user-friendly web application.
